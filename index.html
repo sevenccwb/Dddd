@@ -1,0 +1,400 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SEVENC - Manutenção Predial</title>
+
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <style>
+
+        @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap');
+
+        * {
+            font-family: 'Poppins', sans-serif;
+        }
+
+        body {
+            background-color: #000;
+            color: #fff;
+        }
+
+        .btn-red {
+            background: linear-gradient(135deg, #ff0000, #cc0000);
+        }
+
+        .btn-red:hover {
+            background: linear-gradient(135deg, #cc0000, #990000);
+        }
+
+        .card-bg {
+            background-color: #111;
+            border: 1px solid #222;
+        }
+
+        .btn-emergency {
+            background: linear-gradient(135deg, #ff4400, #cc0000);
+            animation: pulse 2s infinite;
+        }
+
+        .btn-emergency:hover {
+            background: linear-gradient(135deg, #cc0000, #990000);
+        }
+
+        @keyframes pulse {
+            0% {
+                box-shadow: 0 0 0 0 rgba(255, 0, 0, 0.7);
+            }
+
+            70% {
+                box-shadow: 0 0 0 15px rgba(255, 0, 0, 0);
+            }
+
+            100% {
+                box-shadow: 0 0 0 0 rgba(255, 0, 0, 0);
+            }
+        }
+
+        .preview img,
+        .preview video {
+            width: 100%;
+            height: 90px;
+            object-fit: cover;
+            border-radius: 12px;
+            border: 1px solid #333;
+        }
+
+    </style>
+</head>
+
+<body class="pb-20">
+
+<!-- HEADER -->
+<header class="sticky top-0 z-50 bg-black/90 border-b border-red-700 shadow-lg">
+
+    <div class="container mx-auto px-4 py-4 text-center">
+
+        <div class="flex items-center justify-center gap-3 mb-2">
+
+            <img src="logo.png"
+                alt="Logo SEVENC"
+                class="h-16 w-16 object-contain rounded-lg">
+
+            <h1 class="text-4xl font-bold tracking-wider text-white">
+                SEVENC
+            </h1>
+
+        </div>
+
+        <p class="text-sm text-gray-400">
+            Solução 24 Horas para Atender Sua Administradora, Imobiliária e Residência
+        </p>
+
+    </div>
+
+</header>
+
+<!-- HOME -->
+<section class="container mx-auto px-4 py-10 text-center">
+
+    <div class="max-w-md mx-auto">
+
+        <h2 class="text-2xl font-bold mb-8">Bem-vindo!</h2>
+
+        <div class="grid gap-4">
+
+            <a href="#servicos"
+                class="btn-red text-white font-semibold py-4 px-6 rounded-xl shadow-lg transition transform hover:scale-105">
+
+                <i class="fas fa-tools mr-2"></i>
+                NOSSOS SERVIÇOS
+
+            </a>
+
+            <a href="#orcamento"
+                class="btn-red text-white font-semibold py-4 px-6 rounded-xl shadow-lg transition transform hover:scale-105">
+
+                <i class="fas fa-file-invoice-dollar mr-2"></i>
+                SOLICITAR ORÇAMENTO
+
+            </a>
+
+            <a href="https://wa.me/5541987879241?text=Olá! Preciso de ajuda."
+                target="_blank"
+                class="btn-red text-white font-semibold py-4 px-6 rounded-xl shadow-lg transition transform hover:scale-105">
+
+                <i class="fas fa-phone-volume mr-2"></i>
+                FALE CONOSCO
+
+            </a>
+
+            <a href="https://wa.me/5541987879241?text=🚨 EMERGÊNCIA SEVENC 🚨%0A%0APreciso de atendimento urgente!"
+                target="_blank"
+                class="btn-emergency text-white font-bold py-4 px-6 rounded-xl shadow-lg transition transform hover:scale-105">
+
+                <i class="fas fa-bolt-lightning mr-2"></i>
+                PLANTÃO DE EMERGÊNCIA
+
+                <p class="text-xs font-normal opacity-80 mt-1">
+                    ATENDIMENTO 24 HORAS
+                </p>
+
+            </a>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- SERVIÇOS -->
+<section id="servicos" class="container mx-auto px-4 py-10">
+
+    <h2 class="text-2xl font-bold mb-6 text-center">
+        <i class="fas fa-briefcase text-red-600"></i>
+        Nossos Serviços
+    </h2>
+
+    <div class="grid grid-cols-1 gap-4 max-w-md mx-auto">
+
+        <div class="card-bg p-4 rounded-xl flex items-center">
+            <i class="fas fa-bolt text-red-600 text-3xl mr-4"></i>
+            <div>
+                <h3 class="font-bold text-lg">⚡ ELÉTRICA</h3>
+                <p class="text-sm text-gray-400">Instalações, reparos e manutenção.</p>
+            </div>
+        </div>
+
+        <div class="card-bg p-4 rounded-xl flex items-center">
+            <i class="fas fa-faucet text-red-600 text-3xl mr-4"></i>
+            <div>
+                <h3 class="font-bold text-lg">🚰 HIDRÁULICA</h3>
+                <p class="text-sm text-gray-400">Vazamentos, tubulações e desentupimentos.</p>
+            </div>
+        </div>
+
+        <div class="card-bg p-4 rounded-xl flex items-center">
+            <i class="fas fa-paint-roller text-red-600 text-3xl mr-4"></i>
+            <div>
+                <h3 class="font-bold text-lg">🎨 PINTURA</h3>
+                <p class="text-sm text-gray-400">Interna, externa e acabamentos.</p>
+            </div>
+        </div>
+
+        <div class="card-bg p-4 rounded-xl flex items-center">
+            <i class="fas fa-bricks text-red-600 text-3xl mr-4"></i>
+            <div>
+                <h3 class="font-bold text-lg">🧱 ALVENARIA</h3>
+                <p class="text-sm text-gray-400">Construções, reformas e reparos.</p>
+            </div>
+        </div>
+
+        <div class="card-bg p-4 rounded-xl flex items-center">
+            <i class="fas fa-leaf text-red-600 text-3xl mr-4"></i>
+            <div>
+                <h3 class="font-bold text-lg">🌿 JARDINAGEM & LIMPEZA</h3>
+                <p class="text-sm text-gray-400">Áreas verdes e limpeza geral.</p>
+            </div>
+        </div>
+
+        <div class="card-bg p-4 rounded-xl flex items-center">
+            <i class="fas fa-screwdriver-wrench text-red-600 text-3xl mr-4"></i>
+            <div>
+                <h3 class="font-bold text-lg">🔧 REPAROS GERAIS</h3>
+                <p class="text-sm text-gray-400">Pequenos consertos e manutenção.</p>
+            </div>
+        </div>
+
+        <div class="card-bg p-4 rounded-xl flex items-center">
+            <i class="fas fa-door-open text-red-600 text-3xl mr-4"></i>
+            <div>
+                <h3 class="font-bold text-lg">🏎️ PORTÕES ELETRÔNICOS</h3>
+                <p class="text-sm text-gray-400">Instalação e manutenção.</p>
+            </div>
+        </div>
+
+        <div class="card-bg p-4 rounded-xl flex items-center">
+            <i class="fas fa-video text-red-600 text-3xl mr-4"></i>
+            <div>
+                <h3 class="font-bold text-lg">📹 CÂMERAS CFTV</h3>
+                <p class="text-sm text-gray-400">Segurança e monitoramento.</p>
+            </div>
+        </div>
+
+        <div class="card-bg p-4 rounded-xl flex items-center">
+            <i class="fas fa-shield-alt text-red-600 text-3xl mr-4"></i>
+            <div>
+                <h3 class="font-bold text-lg">🚨 ALARMES</h3>
+                <p class="text-sm text-gray-400">Alarmes monitorados e convencionais.</p>
+            </div>
+        </div>
+
+    </div>
+
+</section>
+
+<!-- FORMULÁRIO -->
+<section id="orcamento" class="container mx-auto px-4 py-10">
+
+    <h2 class="text-2xl font-bold mb-6 text-center">
+        <i class="fas fa-file-invoice-dollar text-red-600"></i>
+        Solicitar Orçamento
+    </h2>
+
+    <form id="formOrcamento" class="max-w-md mx-auto card-bg p-6 rounded-2xl">
+
+        <div class="mb-4">
+            <label class="block text-sm mb-1">Seu Nome</label>
+            <input type="text"
+                id="nome"
+                placeholder="Digite seu nome"
+                class="w-full p-3 rounded-lg bg-zinc-800 border border-zinc-700 outline-none">
+        </div>
+
+        <div class="mb-4">
+            <label class="block text-sm mb-1">Telefone / WhatsApp</label>
+            <input type="tel"
+                id="telefone"
+                placeholder="(00) 00000-0000"
+                class="w-full p-3 rounded-lg bg-zinc-800 border border-zinc-700 outline-none">
+        </div>
+
+        <div class="mb-4">
+            <label class="block text-sm mb-1">Tipo de Serviço</label>
+
+            <select id="servico"
+                class="w-full p-3 rounded-lg bg-zinc-800 border border-zinc-700 outline-none">
+
+                <option>⚡ Elétrica</option>
+                <option>🚰 Hidráulica</option>
+                <option>🎨 Pintura</option>
+                <option>🧱 Alvenaria</option>
+                <option>🌿 Jardinagem & Limpeza</option>
+                <option>🔧 Reparos Gerais</option>
+                <option>🏎️ Portões Eletrônicos</option>
+                <option>📹 Câmeras CFTV</option>
+                <option>🚨 Alarmes</option>
+                <option>Outros</option>
+
+            </select>
+        </div>
+
+        <div class="mb-4">
+            <label class="block text-sm mb-1">Descrição do Problema</label>
+
+            <textarea id="descricao"
+                rows="4"
+                placeholder="Descreva o problema"
+                class="w-full p-3 rounded-lg bg-zinc-800 border border-zinc-700 outline-none"></textarea>
+        </div>
+
+        <div class="mb-4">
+
+            <label class="block text-sm mb-2 font-semibold">
+                📸 Fotos e Vídeos
+            </label>
+
+            <input type="file"
+                id="midias"
+                multiple
+                accept="image/*,video/*"
+                class="w-full p-3 rounded-lg bg-zinc-800 border border-zinc-700 text-sm">
+
+            <p class="text-xs text-gray-400 mt-2">
+                Após abrir o WhatsApp, envie os arquivos selecionados.
+            </p>
+
+            <div id="previewArquivos" class="preview grid grid-cols-3 gap-2 mt-4"></div>
+
+        </div>
+
+        <button type="submit"
+            class="w-full btn-red text-white font-bold py-4 rounded-xl mt-2 shadow-lg transition hover:scale-105">
+
+            <i class="fas fa-paper-plane mr-2"></i>
+            ENVIAR PELO WHATSAPP
+
+        </button>
+
+    </form>
+
+</section>
+
+<script>
+
+const inputMidias = document.getElementById('midias');
+const previewArquivos = document.getElementById('previewArquivos');
+
+inputMidias.addEventListener('change', function () {
+
+    previewArquivos.innerHTML = '';
+
+    const arquivos = this.files;
+
+    for (let arquivo of arquivos) {
+
+        const reader = new FileReader();
+
+        reader.onload = function (e) {
+
+            let elemento;
+
+            if (arquivo.type.startsWith('image/')) {
+
+                elemento = document.createElement('img');
+                elemento.src = e.target.result;
+
+            } else if (arquivo.type.startsWith('video/')) {
+
+                elemento = document.createElement('video');
+                elemento.src = e.target.result;
+                elemento.controls = true;
+
+            }
+
+            previewArquivos.appendChild(elemento);
+
+        }
+
+        reader.readAsDataURL(arquivo);
+
+    }
+
+});
+
+
+const formOrcamento = document.getElementById('formOrcamento');
+
+formOrcamento.addEventListener('submit', function (e) {
+
+    e.preventDefault();
+
+    const nome = document.getElementById('nome').value;
+    const telefone = document.getElementById('telefone').value;
+    const servico = document.getElementById('servico').value;
+    const descricao = document.getElementById('descricao').value;
+
+    const mensagem =
+`📋 NOVO ORÇAMENTO - SEVENC\n\n` +
+`👤 Nome: ${nome}\n` +
+`📞 Telefone: ${telefone}\n` +
+`🛠️ Serviço: ${servico}\n\n` +
+`📝 Problema:\n${descricao}\n\n` +
+`📎 Vou enviar fotos e vídeos em anexo.`;
+
+    const numero = '5541987879241';
+
+    const url = `https://wa.me/${numero}?text=${encodeURIComponent(mensagem)}`;
+
+    window.open(url, '_blank');
+
+});
+
+</script>
+
+</body>
+</html>
